@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkme=globalThis.webpackChunkme||[]).push([[597],{8334(e){e.exports=JSON.parse('{"blogTitle":"My Awesome Blog","blogDescription":"A great blog with homepage Docusaurus integration","totalPosts":14,"totalRecentPosts":3}')}}]);
