@@ -9,9 +9,9 @@ image: /img/14_am-i-getting-dumber-my-experience-with-ai-dependence/featured.png
 
 Hello, hello everyone!
 
-AI / LLM / Agents are moving insanely fast, and they're producing a lot of cool stuff. CEOs go online and confidently announce they'll replace software engineers with AI, replace a whole department with AI, orchestrate 1000 agents running 24 hours a day to synthesize knowledge... Wow, that's great 👍
+AI / LLM / Agents are moving insanely fast, and they're producing a lot of cool stuff. CEOs go online and confidently announce they'll replace software engineers with AI, replace a whole department with AI, orchestrate 1000 agents running 24 hours a day to synthesize knowledge... Wow, that's great 👍 I really love what agents can do, but I think there's a lot of marketing behind those claims.
 
-Honestly, I use them a lot too... in my daily work, in my research, and to find new ideas. You don't have to go as hardcore as those CEOs. But lately I've been asking myself: how is AI affecting *people*, and me in particular?
+Honestly, I use them a lot too... in my daily work, in my research, etc. Essentially, my entire current job involves coordinating agents to accomplish tasks. But lately I've been asking myself: how is AI affecting *people*, and me in particular?
 
 <!--truncate-->
 
@@ -44,13 +44,13 @@ Feeling "dull" is only one part of it. The more I pay attention, the more I see 
 
 ### The illusion
 
-Social media is full of "facts" about how people use AI these days, like "students are increasingly delusional about their abilities" or "CEOs are increasingly delusional about their power". Honestly, I think there's some truth in it, because I've run into cases like that myself :v
+Social media is full of "facts" about how people use AI these days, like "students are increasingly delusional about their abilities" or "random CEOs are increasingly delusional about their power". Honestly, I think there's some truth in it, because I've run into cases like that myself :v
 
 A student came to an interview with a very impressive CV, a technical skills section full of keywords... but when I asked about any of them, he stumbled and couldn't answer. I even got the answer *"AI did everything, why worry, bro"*... so impressive!!!?!!
 
 What made me think wasn't that he used AI. It's that he **didn't know what he didn't know**. AI produces results that look reasonable, so the feeling of "I can do this" comes way too easily, until the interview drags you back to reality.
 
-To get good output from AI, you need to be a supervisor with real expertise, not someone fumbling around with AI in an area you don't understand yourself. Because to evaluate AI's output, you need the very knowledge that AI is doing for you. People with a foundation use AI as a lever. People without one use it as a crutch, without realizing they can't stand on their own.
+To get good output from AI, you need to be a supervisor with real expertise, not someone fumbling around with AI in an area you don't understand yourself. Because to evaluate AI's output, you need the very knowledge that AI is doing for you. People with a foundation can use AI as a lever. If you don't have one yet, that lever can easily become a crutch: you may not realize what you're missing.
 
 > People who are good at using AI will get even better. People who are "good" at using AI will get even more delusional.
 
@@ -81,7 +81,7 @@ No formula yet; these are just things I'm trying:
 
 Back to the question at the start: am I getting dumber? I don't think so. But I'm getting **dull**. The foundational knowledge is still there; the thinking reflexes are what's wearing down: researching by myself, reading carefully, digging deep into a problem. It's like a knife that hasn't been sharpened in a long time: not because the knife is bad, but because nobody has bothered to sharpen it.
 
-AI doesn't make us dull by itself. But **handing everything over without thinking for ourselves** does. The more powerful the tool, the more expensive laziness becomes, because the tool hides that laziness so well.
+AI doesn't make us dull by itself. But **handing everything over without thinking for ourselves** can. The more powerful the tool, the more expensive laziness becomes, because the tool hides that laziness so well.
 
 So instead of asking "should I use AI?", I think the better question is: **which parts of the thinking process am I willing to hand off, and which parts must I keep?** For me, those are understanding the problem, asking questions, and evaluating results. AI is welcome to help with the rest.
 
